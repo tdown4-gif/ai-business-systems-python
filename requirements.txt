@@ -1,0 +1,13 @@
+# Core beginner-friendly dependencies will be added as projects need them.
+
+# API calls
+requests
+python-dotenv
+
+# Data handling
+pandas
+openpyxl
+
+# Later phases
+fastapi
+uvicorn

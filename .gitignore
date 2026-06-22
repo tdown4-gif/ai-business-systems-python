@@ -1,0 +1,12 @@
+# Keep API keys out of Git.
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# Local data files that may contain private info
+/data/private/
+*.xlsx
+*.xls
