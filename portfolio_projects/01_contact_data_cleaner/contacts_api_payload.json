@@ -1,0 +1,24 @@
+{
+  "sourceSystem": "csv_contact_cleaner",
+  "recordCount": 3,
+  "contacts": [
+    {
+      "fullName": "Maya Chen",
+      "companyName": "Northstar Analytics",
+      "emailAddress": "maya.chen@example.com",
+      "source": "csv_import"
+    },
+    {
+      "fullName": "Luis Rivera",
+      "companyName": "Brightpath Health",
+      "emailAddress": "luis.rivera@example.com",
+      "source": "csv_import"
+    },
+    {
+      "fullName": "Amara Okafor",
+      "companyName": "Summit Retail Group",
+      "emailAddress": "amara@example.com",
+      "source": "csv_import"
+    }
+  ]
+}
